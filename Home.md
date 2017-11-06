@@ -9,4 +9,6 @@ Here's a hint at a single channel.  Remember that LED strips typically give +V a
 
 ![My first version](https://raw.githubusercontent.com/jamesandariese/FlexLEDBERGController/master/IMG_20171105_185238.jpg)
 
+[![IKEA LEDBERG Flexible Light Strip](http://www.ikea.com/us/en/images/products/ledberg-led-light-strip-flexible-assorted-colors__0405251_PE566662_S4.JPG)](http://www.ikea.com/us/en/catalog/products/30359714/)
+
 [IKEA LEDBERG Flexible Light Strip](http://www.ikea.com/us/en/catalog/products/30359714/)
