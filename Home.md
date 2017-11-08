@@ -1,6 +1,6 @@
-A SmartThings and WiFi controller for the LEDBERG flexible light strip from Ikea.
+### A SmartThings and WiFi controller for the LEDBERG flexible light strip from Ikea.
 
-This project requires some hardware!
+## This project requires some hardware!
 
 Here's a picture.  I'll add a schematic some time.  It's a *really* basic MOSFET switch connected to PWM outputs on the ESP32 though.  If you're up to build this project, you probably can just guess how it works :D
 
